@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: harness
+
+
+logging:
+  level:
+    root: WARN
+    com.harness: INFO
+  pattern:
+    console: "%msg%n"
